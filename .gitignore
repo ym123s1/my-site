@@ -1,0 +1,12 @@
+# Ignore root-level backup files to keep git repository lightweight
+/*.png
+/*.jpg
+/*.jpeg
+/tasks.md
+/git-portable/
+/push_project.ps1
+/download_git.ps1
+
+# OS metadata
+.DS_Store
+Thumbs.db

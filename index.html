@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Optimization -->
+  <title>ישראל, B.S.N, M.H.A | Professional Nurse & Health Systems Portfolio</title>
+  <meta name="description" content="Professional portfolio of Israel, Registered Nurse (B.S.N) & Master of Health Administration (M.H.A). Offering expert home nursing care and clinical health systems coordination.">
+  <meta name="keywords" content="ישראל, B.S.N, M.H.A, Yisraeli, Registered Nurse, Dreemcare, Home Visit Nursing, Clinical AI Protocols, Medical Professional Portfolio">
+  <meta name="author" content="ישראל">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="ישראל, B.S.N, M.H.A | Nurse & Health Systems Portfolio">
+  <meta property="og:description" content="Explore Israel's expertise in internal medicine, community care, and clinical workflows.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- ==========================================
+       ARTISTIC CORNER PAINT STROKE DECORATION
+       ========================================== -->
+  <div class="paint-stroke-container">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" preserveAspectRatio="none">
+      <path class="paint-stroke-path" d="M -10,-10 C 30,35 60,45 110,15 L 110,-10 Z" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <!-- FIXED BOTTOM PAINT STROKE DECORATION (Neon Green-Cyan, Full-sweep, Viewport Fixed) -->
+  <div class="paint-stroke-bottom-container">
+    <svg viewBox="0 0 100 100" width="100%" height="100%" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="paint-stroke-grad-bottom" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#00ff88" />
+          <stop offset="100%" stop-color="#00f0ff" />
+        </linearGradient>
+      </defs>
+      <path d="M -15,115 L -15,15 C 20,20 40,40 70,70 C 95,95 105,110 115,115 Z" fill="url(#paint-stroke-grad-bottom)" />
+      <path d="M -15,60 C 10,40 30,30 60,60 C 85,85 100,105 115,115 C 90,100 75,80 50,50 C 25,20 5,30 -15,50 Z" fill="url(#paint-stroke-grad-bottom)" opacity="0.75" />
+      <path d="M -15,30 C 5,10 25,10 45,40 C 65,70 85,95 115,115 C 80,95 60,70 40,45 C 20,20 0,20 -15,25 Z" fill="url(#paint-stroke-grad-bottom)" opacity="0.45" />
+    </svg>
+  </div>
+
+  <!-- ==========================================
+       INITIAL LANGUAGE SPLASH SCREEN
+       ========================================== -->
+  <div id="splashScreen" class="splash-overlay">
+    <div class="splash-full-container">
+      <div class="splash-img-wrapper">
+        <!-- Exact filename requested by user: assets/[תמונת פתיחה.jpg] -->
+        <img src="assets/[תמונת פתיחה.jpg]" alt="תמונת פתיחה" class="splash-full-img" onerror="this.src='assets/hero_medical_tech.png';">
+      </div>
+      <div class="splash-buttons-floating">
+        <button id="btnHe" class="btn btn-primary btn-splash">עברית</button>
+        <button id="btnEn" class="btn btn-secondary btn-splash">English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       HEADER / NAVIGATION
+       ========================================== -->
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo" id="headerLogo">
+        <!-- Next to logo text, image tag logo.jpg -->
+        <img src="assets/logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none';">
+        <div class="logo-text-wrapper">
+          <span class="logo-text"><span class="brand-dark">ישרא</span><span class="brand-accent">לי</span></span>
+          <span class="logo-sub">profesional personal care</span>
+        </div>
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-link active"><a href="#home" data-translate="nav_home">Home</a></li>
+          <li class="nav-link"><a href="#about" data-translate="nav_about">About</a></li>
+          <li class="nav-link"><a href="#resume" data-translate="nav_resume">Resume</a></li>
+          <li class="nav-link"><a href="#services" data-translate="nav_services">Services</a></li>
+          <li class="nav-link"><a href="#creations" data-translate="nav_creations">Creations</a></li>
+          <li class="nav-link"><a href="#contact" data-translate="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">HE</button>
+        <a href="#contact" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.85rem;" data-translate="hire_me">Contact</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <h1 class="hero-title" id="heroTitle" data-translate-html="hero_title">
+            <!-- Rendered dynamically -->
+          </h1>
+          <h2 class="hero-subtitle" id="heroSubtitle" data-translate="hero_subtitle">
+            <!-- Rendered dynamically -->
+          </h2>
+          <p class="hero-description" id="heroDesc" data-translate="hero_desc">
+            <!-- Rendered dynamically -->
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i data-lucide="mail"></i> <span data-translate="hero_cta_contact">Get In Touch</span>
+            </a>
+            <a href="#services" class="btn btn-secondary">
+              <i data-lucide="heart"></i> <span data-translate="hero_cta_services">Explore Services</span>
+            </a>
+          </div>
+          <div class="hero-credentials-list" id="heroCredentials">
+            <div class="hero-credential-item">
+              <i data-lucide="award" class="lucide-icon"></i>
+              <span data-translate="cred_rn">Bachelor of Science in Nursing (B.S.N)</span>
+            </div>
+            <div class="hero-credential-item">
+              <i data-lucide="graduation-cap" class="lucide-icon"></i>
+              <span data-translate="cred_mha">M.H.A (Master of Health Administration)</span>
+            </div>
+            <div class="hero-credential-item">
+              <i data-lucide="shield" class="lucide-icon"></i>
+              <span data-translate="cred_spec">Clinical experience in internal medicine</span>
+            </div>
+            <div class="hero-credential-item">
+              <i data-lucide="activity" class="lucide-icon"></i>
+              <span data-translate="cred_tech">Clinical Technology Operations</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-image-container reveal" style="transition-delay: 0.1s;">
+          <div class="hero-image-wrapper">
+            <!-- Subject main profile picture assets/משלב ידיים.png -->
+            <img src="assets/משלב ידיים.png" alt="Israel" id="heroImage" onerror="this.src='assets/hero_medical_tech.png';">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT SECTION
+       ========================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-image-wrapper">
+          <img src="assets/סטטוסקופ.png" alt="Stethoscope" class="about-img" onerror="this.src='assets/hero_medical_tech.png';">
+        </div>
+        <div class="about-content">
+          <span class="section-badge" data-translate="about_badge" style="margin-bottom: 12px;">Biography</span>
+          <h2 class="about-section-title" data-translate="about_title">About Israel</h2>
+          <p class="about-section-subtitle" data-translate="about_subtitle">Clinical Care and Health Systems Practice</p>
+          <p id="aboutText" data-translate="about_text" style="font-size: 1.15rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 32px;">
+            <!-- Rendered dynamically -->
+          </p>
+          <div class="about-stats">
+            <div style="text-align: center;">
+              <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-teal); line-height: 1;">B.S.N</div>
+              <div style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 8px;" data-translate="about_stat_rn">B.S.N Degree</div>
+            </div>
+            <div style="text-align: center;">
+              <div style="font-size: 2.5rem; font-weight: 800; color: var(--accent-blue); line-height: 1;">M.H.A</div>
+              <div style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; margin-top: 8px;" data-translate="about_stat_mha">Master of Health Admin</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       RESUME SECTION
+       ========================================== -->
+  <section id="resume" class="section">
+    <div class="container" style="position: relative;">
+      
+      <!-- Floating/Centered CV PDF Action -->
+      <div class="resume-action-floating reveal">
+        <a href="assets/קו''ח ישראל.pdf" target="_blank" class="btn btn-primary btn-cv-pdf">
+          <i data-lucide="file-text"></i> <span data-translate="resume_pdf_btn">Open CV (PDF)</span>
+        </a>
+      </div>
+
+      <div class="section-header reveal">
+        <span class="section-badge" data-translate="resume_badge">Curriculum Vitae</span>
+        <h2 class="section-title" data-translate="resume_title">Professional Resume</h2>
+        <p class="section-subtitle" data-translate="resume_subtitle">Education, clinical practice history, and management credentials.</p>
+      </div>
+
+      <div class="resume-layout">
+        <!-- Experience Column -->
+        <div class="reveal">
+          <h2 class="resume-column-title">
+            <i data-lucide="briefcase"></i> <span data-translate="resume_exp_title">Experience</span>
+          </h2>
+          <div class="timeline" id="experienceTimeline">
+            <!-- Populated dynamically by main.js based on language selection -->
+          </div>
+        </div>
+
+        <!-- Education Column -->
+        <div class="reveal" style="transition-delay: 0.1s; display: flex; flex-direction: column;">
+          <h2 class="resume-column-title">
+            <i data-lucide="graduation-cap"></i> <span data-translate="resume_edu_title">Education</span>
+          </h2>
+          <div class="timeline" id="educationTimeline" style="margin-bottom: 32px;">
+            <!-- Populated dynamically by main.js based on language selection -->
+          </div>
+          <div class="resume-image-wrapper">
+            <img src="assets/לימודים.png" alt="Education" class="resume-img" onerror="this.src='לימודים.png';">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge" data-translate="services_badge">What I Do</span>
+        <h2 class="section-title" data-translate="services_title">Clinical Services</h2>
+        <p class="section-subtitle" data-translate="services_subtitle">Delivering high-quality healthcare interventions directly to patients in a home environment.</p>
+      </div>
+
+      <div class="services-layout reveal">
+        <div class="services-image-wrapper">
+          <img src="assets/בהקשבה.png" alt="Clinical Services" class="services-img" onerror="this.src='בהקשבה.png';">
+        </div>
+        <div class="services-grid" id="servicesGrid">
+          <!-- Populated dynamically by main.js based on language selection -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CREATIONS / PORTFOLIO SECTION
+       ========================================== -->
+  <section id="creations" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge" data-translate="creations_badge">Creations</span>
+        <h2 class="section-title" data-translate="creations_title">Portfolio & Digital Innovation</h2>
+        <p class="section-subtitle" data-translate="creations_subtitle">Pioneering tools where technology and medicine converge.</p>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Populated dynamically by main.js based on language selection -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge" data-translate="contact_badge">Get In Touch</span>
+        <h2 class="section-title" data-translate="contact_title">At your service</h2>
+        <p class="section-subtitle" data-translate="contact_subtitle">Reach out for community nursing care, home visits, or health systems inquiries.</p>
+      </div>
+
+      <div class="contact-layout reveal">
+        <!-- Information Box -->
+        <div class="contact-info-card">
+          <h3 class="contact-info-title" data-translate="contact_connect">Let's connect</h3>
+          <p class="contact-info-desc" data-translate="contact_connect_desc">Feel free to message me regarding shifts, home care visits, or Dreemcare inquiries.</p>
+          
+          <div class="contact-details">
+            <!-- Active Mail Link -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="contact-detail-text">
+                <h4 data-translate="contact_label_email">Email</h4>
+                <p><a href="mailto:ym123s1@gmail.com" class="contact-link" style="color: #ffffff; text-decoration: underline;">ym123s1@gmail.com</a></p>
+              </div>
+            </div>
+
+            <!-- Active Tel Link -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <i data-lucide="phone"></i>
+              </div>
+              <div class="contact-detail-text">
+                <h4 data-translate="contact_label_phone">Phone</h4>
+                <p><a href="tel:052-767-0137" class="contact-link" style="color: #ffffff; text-decoration: underline;">052-767-0137</a></p>
+              </div>
+            </div>
+
+            <!-- Active WhatsApp Link -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <i data-lucide="message-circle"></i>
+              </div>
+              <div class="contact-detail-text">
+                <h4 data-translate="contact_label_whatsapp">WhatsApp</h4>
+                <p><a href="https://wa.me/972527670137" target="_blank" rel="noopener noreferrer" class="contact-link" style="color: #ffffff; text-decoration: underline;">+972-52-767-0137</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Card -->
+        <div class="contact-form-card">
+          <!-- Form content block -->
+          <div id="formContent">
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name" class="form-label" data-translate="contact_form_name">Full Name</label>
+                  <input type="text" id="name" class="form-input" data-translate-placeholder="contact_form_placeholder_name">
+                  <span class="form-error-msg" id="nameError">Name error</span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label" data-translate="contact_form_email">Email Address</label>
+                  <input type="email" id="email" class="form-input" data-translate-placeholder="contact_form_placeholder_email">
+                  <span class="form-error-msg" id="emailError">Email error</span>
+                </div>
+              </div>
+              <div class="form-group full-width" style="margin-bottom: 24px;">
+                <label for="message" class="form-label" data-translate="contact_form_msg">Your Message</label>
+                <textarea id="message" class="form-input" data-translate-placeholder="contact_form_placeholder_msg"></textarea>
+                <span class="form-error-msg" id="messageError">Message error</span>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i data-lucide="send"></i> <span data-translate="contact_form_send">Send Message</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Success Container -->
+          <div id="successContainer" class="form-success-container">
+            <div class="success-icon-box">
+              <i data-lucide="check-circle" style="width: 48px; height: 48px;"></i>
+            </div>
+            <h3 class="success-title" data-translate="success_title">Message Received!</h3>
+            <p class="success-desc" data-translate="success_desc">Thank you for reaching out. Israel will review your inquiry and get back to you within 24 hours.</p>
+            <button id="resetFormBtn" class="btn btn-secondary" data-translate="success_reset">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <a href="#" class="logo">
+          <img src="assets/logo.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none';">
+          <div class="logo-text-wrapper">
+            <span class="logo-text"><span class="brand-dark">ישרא</span><span class="brand-accent">לי</span></span>
+            <span class="logo-sub">profesional personal care</span>
+          </div>
+        </a>
+      </div>
+      <p class="footer-desc" data-translate="footer_desc">Providing high-acuity internal medicine nursing care, clinical practice, and custom digital tools to maximize patients' well-being and clinical efficiency.</p>
+      
+      <ul class="footer-links">
+        <li><a href="#home" data-translate="nav_home">Home</a></li>
+        <li><a href="#about" data-translate="nav_about">About</a></li>
+        <li><a href="#resume" data-translate="nav_resume">Resume</a></li>
+        <li><a href="#services" data-translate="nav_services">Services</a></li>
+        <li><a href="#creations" data-translate="nav_creations">Creations</a></li>
+        <li><a href="#contact" data-translate="nav_contact">Contact</a></li>
+      </ul>
+      
+      <p class="footer-copy" data-translate="footer_copy">&copy; 2026 Yisraeli. All rights reserved. All licensing standards registered under MOH protocols.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts loaded sequentially to avoid CORS warnings -->
+  <script src="js/translations.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
