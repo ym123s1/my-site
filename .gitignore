@@ -6,6 +6,7 @@
 /git-portable/
 /push_project.ps1
 /download_git.ps1
+/push.bat
 
 # OS metadata
 .DS_Store
